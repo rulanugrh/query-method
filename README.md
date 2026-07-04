@@ -1,4 +1,6 @@
-![HTTP Query](.github/image.png)
+<div align="center">
+   <img src=".github/image.png" />
+</div>
 
 ## Description
 This repo just a example case of implementation query method for search data with go and framework fiber. In case i have 100 row data in table orders, and create some load test for comparation latency request per seconds handle it. I use 3 method for implementation is a `GET`, `POST`, and last one `QUERY` method and load test that method with 10.000 requests of 5 seconds. Anyway, it just example in production we know, requests a dynamic, we dont know about how many request will come to endpoint, so make it a preference u to implement `QUERY` method
